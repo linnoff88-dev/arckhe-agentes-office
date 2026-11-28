@@ -1,4 +1,4 @@
-# Agentes: o Novo Office da Era da IA — Formação INEMA.CLUB
+# Agentes: o Novo Office da Era da IA — Formação ARCKHé AI
 
 Formação-mãe com 4 caminhos por perfil (Operacional, Empreendedor, Profissional Liberal,
 Gestor e Líder). O aluno não assiste aula: monta o próprio ambiente de trabalho com agentes.
@@ -20,10 +20,10 @@ Gestor e Líder). O aluno não assiste aula: monta o próprio ambiente de trabal
 
 Publicação: GitHub Pages (branch `main`, raiz). Deploy = git push.
 
-<!-- inema-backlink:v1 -->
-## Mais no INEMA.CLUB
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHé AI
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/204-agentes-o-novo-office-formacao-por-perfil/)
-- [Guia: como aprender inteligência artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
-<!-- /inema-backlink:v1 -->
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agentes-office/curso/liberal/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agentes-office/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentes-office/)
+<!-- /arckhe-backlink:v1 -->

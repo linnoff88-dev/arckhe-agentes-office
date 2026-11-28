@@ -49,7 +49,7 @@ Reels/Shorts ─► Página de lançamento ─► Aula aberta 15 min ─► Cami
 (dor + história) (seletor de perfil)     (1ª vitória real)      (8 módulos, v5)
 ```
 
-### Topo — conteúdo curto (Reels/Shorts, skill `roteirista-inema`)
+### Topo — conteúdo curto (Reels/Shorts, skill `roteirista-arckhe`)
 - **Formato:** 1 dor por vídeo, 1 perfil por vídeo. Gancho nos 3 primeiros segundos pela DOR, nunca pela ferramenta.
 - **Série sugerida:** "O novo Office" — cada episódio mostra UM agente resolvendo UMA tarefa real de UMA profissão em tempo real (tela + narração). O espectador vê o resultado antes de ouvir qualquer termo técnico.
 - Exemplos de ganchos:
@@ -97,7 +97,7 @@ Reels/Shorts ─► Página de lançamento ─► Aula aberta 15 min ─► Cami
 | 3 | **Profissional Liberal com IA** | "Você vive da sua expertise — consultório, escritório, consultoria?" | "Sua experiência de 20 anos operando 24h: pareceres, relatórios e triagem com a sua assinatura." |
 | 4 | **Gestor e Líder com IA** | "Você responde por uma equipe e por resultados?" | "Chegue em toda reunião com análise pronta — e lidere com dados, não com achismo." |
 
-Marca-mãe: **Agentes: o Novo Office da Era da IA** — Formação INEMA.CLUB.
+Marca-mãe: **Agentes: o Novo Office da Era da IA** — Formação ARCKHé AI.
 
 ---
 
