@@ -1,4 +1,6 @@
-# Agentes: o Novo Office da Era da IA — Formação ARCKHé AI
+[![arckhe-agentes-office — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-agentes-office/)
+
+# Agentes: o Novo Office da Era da IA — Formação ARCKHÉ AI
 
 Formação-mãe com 4 caminhos por perfil (Operacional, Empreendedor, Profissional Liberal,
 Gestor e Líder). O aluno não assiste aula: monta o próprio ambiente de trabalho com agentes.
@@ -21,9 +23,9 @@ Gestor e Líder). O aluno não assiste aula: monta o próprio ambiente de trabal
 Publicação: GitHub Pages (branch `main`, raiz). Deploy = git push.
 
 <!-- arckhe-backlink:v1 -->
-## Mais no ARCKHé AI
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agentes-office/curso/liberal/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agentes-office/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentes-office/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agentes-office/cursos/204-agentes-o-novo-office-formacao-por-perfil/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agentes-office/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentes-office/cursos/)
 <!-- /arckhe-backlink:v1 -->

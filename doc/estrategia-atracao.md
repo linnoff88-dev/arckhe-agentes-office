@@ -97,7 +97,7 @@ Reels/Shorts ─► Página de lançamento ─► Aula aberta 15 min ─► Cami
 | 3 | **Profissional Liberal com IA** | "Você vive da sua expertise — consultório, escritório, consultoria?" | "Sua experiência de 20 anos operando 24h: pareceres, relatórios e triagem com a sua assinatura." |
 | 4 | **Gestor e Líder com IA** | "Você responde por uma equipe e por resultados?" | "Chegue em toda reunião com análise pronta — e lidere com dados, não com achismo." |
 
-Marca-mãe: **Agentes: o Novo Office da Era da IA** — Formação ARCKHé AI.
+Marca-mãe: **Agentes: o Novo Office da Era da IA** — Formação ARCKHÉ AI.
 
 ---
 

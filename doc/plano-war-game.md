@@ -1,4 +1,4 @@
-# War Game — Formação "Agentes: o Novo Office da Era da IA" (ARCKHé AI)
+# War Game — Formação "Agentes: o Novo Office da Era da IA" (ARCKHÉ AI)
 
 > Planejamento completo da formação-mãe com 4 caminhos por perfil, feito como **war game**:
 > não assumimos o caminho feliz. O inimigo principal deste projeto **não é técnico — é a
@@ -11,7 +11,7 @@
 
 ## Preâmbulo (para um agente começando do zero)
 
-O ARCKHé AI vai lançar uma **formação-mãe** chamada **"Agentes: o Novo Office da Era da IA"**
+O ARCKHÉ AI vai lançar uma **formação-mãe** chamada **"Agentes: o Novo Office da Era da IA"**
 com **4 caminhos por perfil**:
 
 1. **Operacional com IA** — administrativo, financeiro, atendimento, RH, analistas.
@@ -29,7 +29,7 @@ com agentes** e sair com um "sistema operacional de IA" funcionando com material
 **Formato de execução dos cursos:** skill `formato-curso-v5` (página única, dark editorial,
 promessa + tempo em toda aula, prática multi-modo sem terminal nos módulos iniciais, exemplos
 por profissão obrigatórios em 100% dos steps). Publicação: GitHub Pages + card no portal
-(linnoff88-dev.github.io/arckhe-agentes-office), via git push — nunca Vercel direto.
+(https://linnoff88-dev.github.io/arckhe-agentes-office/arckhe-agentes-office), via git push — nunca Vercel direto.
 
 **Restrição central (o inimigo):** o público-alvo tem **resistência e limitação** —
 "não sou técnico", "não tenho tempo", "já tentei ChatGPT e não mudou nada", "isso é pra
@@ -107,7 +107,7 @@ sozinha; a página converte visitante frio.
 | Promessa inflada gera desconfiança | Comentários céticos, reembolso alto depois | Promessas verificáveis estilo v5 ("você sai com X funcionando em Y min"), nunca "domine a IA" |
 
 **Critérios de saída:**
-- [ ] `lancamento/index.html` publicada (self-contained, dark âmbar ARCKHé AI, responsiva).
+- [ ] `lancamento/index.html` publicada (self-contained, dark âmbar ARCKHÉ AI, responsiva).
 - [ ] Página passa o teste dos 5 segundos: pessoa do público diz em 1 frase o que ganha.
 - [ ] Aula-isca de 15 min escrita e testada com ≥1 pessoa real de ≥2 perfis: ambas terminam com um agente colado e rodando.
 - [ ] CTA da página leva à isca, não direto ao checkout.
