@@ -25,7 +25,7 @@ Publicação: GitHub Pages (branch `main`, raiz). Deploy = git push.
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agentes-office/cursos/204-agentes-o-novo-office-formacao-por-perfil/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agentes-office/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentes-office/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-agentes-office/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-agentes-office/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-agentes-office/)
 <!-- /arckhe-backlink:v1 -->
